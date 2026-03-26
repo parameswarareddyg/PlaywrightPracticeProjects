@@ -1,0 +1,12 @@
+const {test,expect} = require('@playwright/test')
+const Login = require('../pages/OrangeHrm/login')
+const Home = require('../pages/OrangeHrm/home')
+test("loginIntoApplication",async ({page}) =>{
+    await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login')
+    const loginPage = new Login(page)
+    await loginPage.loginIntoApplication("Admin","admin123")
+    const homePage = new Home(page)
+    await homePage.verifyDashboardTitle()
+    await homePage.logoutFromApplication()
+    await loginPage.verifyLoginPage()
+})

@@ -1,0 +1,1 @@
+[{"uid":"b01ea001cc131e77","name":"Login To Application with Admin","time":{"start":1773057493097,"stop":1773057504154,"duration":11057},"status":"passed","severity":"normal"},{"uid":"6aad8e55809ed17b","name":"Login To Application with Admin1","time":{"start":1773057511393,"stop":1773057531957,"duration":20564},"status":"failed","severity":"normal"}]

@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","11057","Login To Application with Admin","chromium","2026-03-09","passed","2026-03-09","Orange Hrm Application","orangehrm.spec.js","",""
+"","20564","Login To Application with Admin1","chromium","2026-03-09","failed","2026-03-09","Orange Hrm Application","orangehrm.spec.js","",""

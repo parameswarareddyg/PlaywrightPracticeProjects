@@ -1,0 +1,12 @@
+npm init playwright@latest
+npx playwright test
+npx playwright show-report
+npx playwright codegen https://opensource-demo.orangehrmlive.com/web/index.php/auth/login -o ./tests/codegen.spec.js --channel=chromium --target=javascript
+npx playwright test ./tests/login.spec.js --headed --retries=2
+
+
+allure report
+npm install -g allure-commandline --save-dev
+allure --version
+allure generate allure-results -o allure-report --clean
+allure open allure-report

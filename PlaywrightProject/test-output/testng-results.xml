@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-28T13:42:04 IST" name="Default suite" finished-at="2025-12-28T13:43:14 IST" duration-ms="69443">
+    <groups>
+    </groups>
+    <test started-at="2025-12-28T13:42:04 IST" name="Default test" finished-at="2025-12-28T13:43:14 IST" duration-ms="69443">
+      <class name="Practise.DropDowns">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:Practise.DropDowns@71d44a3]" started-at="2025-12-28T13:41:06 IST" name="launchBrowser" finished-at="2025-12-28T13:42:04 IST" duration-ms="58446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="createContextandPage()[pri:0, instance:Practise.DropDowns@71d44a3]" started-at="2025-12-28T13:42:04 IST" name="createContextandPage" finished-at="2025-12-28T13:42:31 IST" duration-ms="26827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContextandPage -->
+        <test-method signature="traceView()[pri:0, instance:Practise.DropDowns@71d44a3]" started-at="2025-12-28T13:42:31 IST" name="traceView" finished-at="2025-12-28T13:43:13 IST" duration-ms="41236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- traceView -->
+        <test-method is-config="true" signature="closeContextandPage()[pri:0, instance:Practise.DropDowns@71d44a3]" started-at="2025-12-28T13:43:13 IST" name="closeContextandPage" finished-at="2025-12-28T13:43:14 IST" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeContextandPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:Practise.DropDowns@71d44a3]" started-at="2025-12-28T13:43:16 IST" name="closeBrowser" finished-at="2025-12-28T13:43:19 IST" duration-ms="3204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- Practise.DropDowns -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

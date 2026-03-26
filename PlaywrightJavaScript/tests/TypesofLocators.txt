@@ -1,0 +1,80 @@
+getByRole() (Recommended Locator)
+
+This locator finds elements based on ARIA roles used for accessibility.
+page.getByRole(role, { name: 'text' })
+<button>Login</button>
+await page.getByRole('button', { name: 'Login' }).click();
+
+getByText()
+
+Used to locate elements using visible text.
+page.getByText("text")
+<button>Submit</button>
+await page.getByText("Submit").click();
+
+getByLabel()
+
+Used for form fields connected to labels.
+await page.getByLabel("Username").fill("paramesh");
+<label>Username</label>
+<input type="text">
+
+
+getByPlaceholder()
+
+Used for inputs that contain a placeholder attribute.
+await page.getByPlaceholder("Enter username").fill("paramesh");
+<input placeholder="Enter username">
+
+getByAltText()
+
+Used for images with alt attribute.
+<input placeholder="Enter username">
+<img src="profile.png" alt="profile picture">
+
+getByTitle()
+
+Locates elements using the title attribute.
+await page.getByTitle("Search").click();
+<button title="Search"></button>
+
+getByTestId()
+
+Used when developers add a test id attribute.
+await page.getByTestId("login-button").click();
+<button data-testid="login-button">Login</button>
+
+
+CSS Locator
+
+Traditional CSS selectors can also be used.
+await page.locator("#username").fill("paramesh");
+<input id="username">
+page.locator(".login-btn")
+page.locator("input[name='email']")
+page.locator("div > button")
+
+
+XPath Locator
+
+You can also use XPath, but it is not recommended in Playwright unless necessary.
+await page.locator("//button[text()='Login']").click();
+
+
+Locator Chaining
+
+Playwright allows chaining locators.
+await page.locator("form").getByRole("button", { name: "Login" }).click();
+
+
+📊 Locator Priority (Best Practice)
+
+Playwright recommends this order:
+
+1️⃣ getByRole() ✅ Best
+2️⃣ getByLabel()
+3️⃣ getByPlaceholder()
+4️⃣ getByText()
+5️⃣ getByTestId()
+6️⃣ CSS locator
+7️⃣ XPath ❌ Least recommended
